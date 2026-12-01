@@ -3,6 +3,7 @@
 ## Overview
 This Python package automatically generates a `.yaml` file specifying a ROS Gazebo bridge.
 It does so by parsing a URDF (XML) file and looking for custom `<bridge>` tags within it.
+The library can also be used to automatically generate a bridge at runtime in a custom launch file.
 
 ## Installation
 
