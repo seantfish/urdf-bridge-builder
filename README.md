@@ -7,7 +7,7 @@ It does so by parsing a URDF (XML) file and looking for custom `<bridge>` tags w
 ## Installation
 
 ```bash
-pip install .
+pip install urdf-bridge-builder
 ```
 
 ## Usage
